@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "label": "汇报工作",
+      "actionId": "reportWork",
+      "bubble": "why~go~how？wo！",
+      "type": "action"
+    },
+    {
+      "label": "邀请打网球",
+      "actionId": "tennisInvite",
+      "bubble": "你打过网球吗？你懂规则吗？",
+      "type": "action"
+    },
+    {
+      "label": "填表",
+      "actionId": "fillForm",
+      "bubble": "太棒啦！我最爱表表了！",
+      "type": "action"
+    },
+    {
+      "label": "安全检查",
+      "actionId": "safetyCheck",
+      "bubble": "所有人！拔掉插头！",
+      "type": "action"
+    },
+    {
+      "label": "退出",
+      "type": "quit"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-electron/
+release/
+*.tsbuildinfo
+npm-debug.log*
+desk-boss-debug.log
+desk-boss-window.png
+first-frame.png

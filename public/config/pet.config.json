@@ -1,0 +1,86 @@
+{
+  "randomIntervalMs": {
+    "min": 5000,
+    "max": 5000
+  },
+  "defaultActionId": "idle",
+  "actions": [
+    {
+      "id": "idle",
+      "sprite": "assets/pet/boss-idle.png",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "frames": 1,
+      "fps": 1,
+      "loop": false,
+      "durationMs": 0,
+      "bubbles": []
+    },
+    {
+      "id": "reportWork",
+      "sprite": "assets/pet/boss-promise.png",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "frames": 4,
+      "fps": 2,
+      "loop": false,
+      "durationMs": 2200,
+      "bubbles": []
+    },
+    {
+      "id": "tennisInvite",
+      "sprite": "assets/pet/boss-meeting.png",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "frames": 4,
+      "fps": 2,
+      "loop": false,
+      "durationMs": 2200,
+      "bubbles": []
+    },
+    {
+      "id": "fillForm",
+      "sprite": "assets/pet/boss-idle.png",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "frames": 4,
+      "fps": 2,
+      "loop": false,
+      "durationMs": 2200,
+      "bubbles": []
+    },
+    {
+      "id": "safetyCheck",
+      "sprite": "assets/pet/boss-progress.png",
+      "frameWidth": 314,
+      "frameHeight": 314,
+      "frames": 4,
+      "fps": 2,
+      "loop": false,
+      "durationMs": 2200,
+      "bubbles": []
+    }
+  ],
+  "randomEvents": [
+    {
+      "actionId": "reportWork",
+      "weight": 1,
+      "bubblePool": ["嗯？", "为什么别人都做的好呢？", "你就是这么推进的吗？", "价值表达！", "机制！！", "我觉得不对…", "我要去陪检查组用餐~❤"]
+    },
+    {
+      "actionId": "tennisInvite",
+      "weight": 1,
+      "bubblePool": ["嗯？", "为什么别人都做的好呢？", "你就是这么推进的吗？", "价值表达！", "机制！！", "我觉得不对…", "我要去陪检查组用餐~❤"]
+    },
+    {
+      "actionId": "fillForm",
+      "weight": 1,
+      "bubblePool": ["嗯？", "为什么别人都做的好呢？", "你就是这么推进的吗？", "价值表达！", "机制！！", "我觉得不对…", "我要去陪检查组用餐~❤"]
+    },
+    {
+      "actionId": "safetyCheck",
+      "weight": 1,
+      "bubblePool": ["嗯？", "为什么别人都做的好呢？", "你就是这么推进的吗？", "价值表达！", "机制！！", "我觉得不对…", "我要去陪检查组用餐~❤"]
+    }
+  ]
+}
